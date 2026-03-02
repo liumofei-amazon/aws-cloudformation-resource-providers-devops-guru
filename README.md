@@ -6,6 +6,10 @@ The CloudFormation Resource Provider Package For Amazon DevOps Guru.
 
 See [CONTRIBUTING](CONTRIBUTING.md#security-issue-notifications) for more information.
 
+## Contact
+
+liumofei@amazon.com
+
 ## License
 
 This project is licensed under the Apache-2.0 License.
